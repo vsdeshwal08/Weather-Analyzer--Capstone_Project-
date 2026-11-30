@@ -2,8 +2,6 @@
 
 An exploratory data analysis (EDA) and visualization project built in Python (`pandas` & `matplotlib`) that analyzes **398 days** of daily meteorological records for **Delhi, India** (`weather.csv`, **January 1, 2013 – February 2, 2014**).
 
-> **Submitted By:** Visvender Singh Deshwal (SOET, K. R. Mangalam University)  
-> **Submitted To:** Ms. Pinky Kumari, Assistant Professor (SOET, K. R. Mangalam University)
 
 ---
 
