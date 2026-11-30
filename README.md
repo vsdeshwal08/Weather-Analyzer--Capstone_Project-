@@ -1,4 +1,4 @@
-# Capstone Project — Weather Analyser
+# Capstone Project - Weather Analyser
 
 An exploratory data analysis (EDA) and visualization project built in Python (`pandas` & `matplotlib`) that analyzes **398 days** of daily meteorological records for **Delhi, India** (`weather.csv`, **January 1, 2013 – February 2, 2014**).
 
